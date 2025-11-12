@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "clases con C#", "clases con C#", "{38DDC674-DF08-9AE7-4B45-5D09AE3DA45A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MiProyecto", "clases con C#\MiProyecto\MiProyecto.csproj", "{DD03195E-76D0-8C37-6F3C-F4FF2C81F39B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DD03195E-76D0-8C37-6F3C-F4FF2C81F39B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DD03195E-76D0-8C37-6F3C-F4FF2C81F39B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DD03195E-76D0-8C37-6F3C-F4FF2C81F39B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DD03195E-76D0-8C37-6F3C-F4FF2C81F39B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{DD03195E-76D0-8C37-6F3C-F4FF2C81F39B} = {38DDC674-DF08-9AE7-4B45-5D09AE3DA45A}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {89325E1E-6969-479C-BA19-039B5DCCFFEC}
+	EndGlobalSection
+EndGlobal
