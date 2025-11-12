@@ -26,7 +26,7 @@ class Program
         emp.CalcularAumento(5); 
         Console.WriteLine("\n-----------------------------\n");
 
-        // ❤️ Salud
+      
         Health salud = new Health(
             nombre: "Danny Bahamón",
             identificacion: 123456,
